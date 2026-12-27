@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>A Little Note for Dad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Pesan jika dibuka bukan di HP -->
+  <div class="desktop-guard" aria-live="polite">
+    <div class="guard-card">
+      <p class="guard-eyebrow">Mobile Only</p>
+      <h1>A Little Note for Dad</h1>
+      <p>Hadiah digital ini sengaja dibuat khusus untuk layar HP. Silakan buka link-nya langsung di HP ya.</p>
+    </div>
+  </div>
+
+  <!-- Bingkai utama khusus layout HP -->
+  <main class="phone-stage">
+    <div class="phone-app">
+
+      <!-- Animasi lembut di sisi kiri & kanan -->
+      <div class="side-ambient" aria-hidden="true">
+        <span class="orb o1"></span>
+        <span class="orb o2"></span>
+        <span class="orb o3"></span>
+        <span class="orb o4"></span>
+        <span class="orb o5"></span>
+        <span class="orb o6"></span>
+      </div>
+
+      <!-- STEP 1: AMPLOP TERTUTUP -->
+      <section class="scene scene-envelope is-active" id="sceneEnvelope">
+        <p class="to-label">To: The Best Dad</p>
+
+        <button type="button" class="envelope-btn" id="openEnvelopeBtn" aria-label="Buka amplop hadiah">
+          <span class="envelope-back"></span>
+          <span class="envelope-pocket"></span>
+          <span class="envelope-flap"></span>
+          <span class="seal">55</span>
+        </button>
+
+        <p class="tap-hint">Tap to Open your present!</p>
+      </section>
+
+      <!-- STEP 2: 3 FOTO SALING TINDIH + LAGU + SURAT + LILIN -->
+      <section class="scene scene-letter" id="sceneLetter">
+        <div class="scene-topbar">
+          <button type="button" class="ghost-btn" id="backToEnvelopeBtn">← Amplop</button>
+          <button type="button" class="music-btn" id="musicBtn" aria-pressed="false">
+            <span id="musicIcon">▶</span>
+            <span class="music-text">Slipping Through My Fingers</span>
+          </button>
+        </div>
+
+        <!-- EDIT DI SINI: Taruh file lagu di folder audio/slipping-through-my-fingers.mp3 -->
+        <audio id="bgMusic" src="audio/slipping-through-my-fingers.mp3" loop preload="none"></audio>
+
+        <div class="scroll-area">
+          <!-- 3 Foto Saling Tindih (tap untuk tukar urutan) -->
+          <div class="photo-stack-wrap">
+            <div class="photo-stack" id="photoStack" title="Tap untuk geser foto">
+              <figure class="stack-card card-1" data-caption="[Caption hero.jpg]">
+                <img
+                  src="images/hero.jpg"
+                  alt="Foto bersama Ayah"
+                  onerror="this.src='https://placehold.co/320x380/EAE3D7/6E6256?text=hero.jpg'"
+                >
+              </figure>
+              <figure class="stack-card card-2" data-caption="[Caption wisuda.jpg]">
+                <img
+                  src="images/wisuda.jpg"
+                  alt="Foto wisuda bersama keluarga"
+                  onerror="this.src='https://placehold.co/320x380/EAE3D7/6E6256?text=wisuda.jpg'"
+                >
+              </figure>
+              <figure class="stack-card card-3" data-caption="[Caption family.jpg]">
+                <img
+                  src="images/family.jpg"
+                  alt="Foto keluarga"
+                  onerror="this.src='https://placehold.co/320x380/EAE3D7/6E6256?text=family.jpg'"
+                >
+              </figure>
+            </div>
+            <!-- EDIT DI SINI: Caption aktif bisa diedit di data-caption tiap foto di atas -->
+            <p class="stack-caption" id="stackCaption">[Caption hero.jpg]</p>
+            <p class="stack-hint">Tap foto untuk gantian</p>
+          </div>
+
+          <!-- Lembaran Surat Full di bawah foto -->
+          <article class="postcard">
+            <!-- EDIT DI SINI: Tanggal surat (opsional) -->
+            <p class="postcard-date"> 25/12/1971-25/12/2026</p>
+
+            <p class="postcard-greeting"><strong>Happy 55th Birthday, Yah!</strong> ❤️</p>
+
+            <p>
+              Selamat ulang tahun yang ke-55 ya yah. Makasih banyak sudah berjuang sejauh ini buat aku dan keluarga. Makasih sudah selalu jadi topangan buat keluarga kita, jadi orang yang selama ini berusaha memastikan semuanya tetap baik-baik saja.
+            </p>
+
+            <p>
+              Terima kasih karena selama ini Ayah nggak pernah menuntut aku harus jadi ini atau itu, nggak pernah memaksa aku untuk selalu lebih dari apa yang aku mampu, tapi tetap tahu kapan harus mengingatkan dan kasih batasan. Aku mungkin nggak selalu bilang, tapi aku benar-benar bersyukur punya Ayah.
+            </p>
+
+            <p>
+              Maaf ya yah, sampai di umurku yang ke-21 ini aku masih belum bisa benar-benar bikin Ayah dan Ibu bangga atau bahagia. Masih sering bandel, masih suka egois, masih banyak tingkah yang mungkin bikin Ayah geleng-geleng kepala. Kadang aku juga sadar kalau masih banyak hal yang harus aku perbaiki dari diri sendiri. Tapi aku masih terus belajar, Yah. Masih berusaha jadi anak yang lebih baik, meskipun mungkin prosesnya nggak selalu kelihatan.
+            </p>
+
+            <p>
+              Aku masih berjuang sampai sekarang. Masih ada banyak hal yang pengin aku capai, banyak tujuan yang sedang aku usahakan. Dan kalau boleh berharap, aku pengin Ayah dan Ibu tetap sehat sampai nanti aku bisa sampai di titik yang selama ini aku perjuangkan. Aku pengin kalian ada di sana, ikut melihat dan merasakan hasil dari semua yang sedang aku usahakan sekarang.
+            </p>
+
+            <p>
+              Jauh dari Ayah dan Ibu selama ini ternyata ngajarin aku banyak hal. Banyak hal yang dulu mungkin kelihatan biasa saja, sekarang justru jadi sesuatu yang aku pahami dan syukuri. Aku jadi lebih ngerti arti tanggung jawab, perjuangan, dan hal-hal kecil yang selama ini mungkin sudah Ayah dan Ibu lakukan tanpa banyak cerita.
+            </p>
+
+            <p>
+              Aku selalu ingat pesan-pesan Ayah dan Ibu. Alhamdulillah, sampai sejauh ini aku masih berusaha menjaga amanat yang kalian titipkan. Kadang memang ada saatnya aku bingung, ada saatnya aku capek, tapi nasihat kalian selalu jadi salah satu hal yang aku ingat setiap kali harus menentukan langkah.
+            </p>
+
+            <p>
+              Oh iya, sebenarnya aku tuh sering banget pengin ngomong banyak hal ke Ayah. Pengin bilang makasih, pengin cerita, pengin mengungkapkan kalau aku sayang sama Ayah. Tapi anehnya, setiap ada kesempatan, aku malah bingung sendiri harus mulai dari mana. Mau ngomong langsung rasanya malu, mau nulis juga bingung menyusun kalimatnya. Akhirnya banyak yang cuma aku simpan sendiri.
+            </p>
+
+            <p>
+              Bukan karena aku nggak punya banyak hal untuk disampaikan, justru karena terlalu banyak sampai aku sendiri nggak tahu harus mengungkapkannya bagaimana. Jadi kalau selama ini aku jarang bilang sayang atau jarang menunjukkan rasa terima kasihku, bukan berarti aku nggak merasakan itu semua ya, Yah.
+            </p>
+
+            <p>
+              Aku juga sadar, kita semua masih sama-sama belajar. Ayah dan Ibu belajar menjadi orang tua untuk pertama kalinya, dan aku juga belajar menjadi anak untuk pertama kalinya. Nggak ada yang benar-benar tahu bagaimana caranya menjalani semuanya dengan sempurna. Kita sama-sama belajar, sama-sama bertumbuh, dan mungkin sesekali masih melakukan kesalahan. Tapi aku bersyukur bisa menjalani semuanya bersama kalian.
+            </p>
+
+            <p>
+              Pokoknya, Ayah harus sehat-sehat terus ya. Jangan lupa jaga kesehatan, jangan terlalu capek, dan semoga selalu diberikan umur panjang serta banyak kebahagiaan. Aku masih pengin punya banyak waktu sama Ayah dan Ibu. Masih banyak cerita yang pengin aku bagi, masih banyak hal yang pengin aku tunjukkan, dan masih banyak momen yang pengin kita lewati bareng-bareng.
+            </p>
+
+            <p>
+              <strong>Terima kasih sudah menjadi Ayahku. Maaf kalau aku belum selalu bisa jadi anak yang membanggakan. Aku masih berproses, masih belajar, dan masih berusaha. Semoga Ayah selalu ada untuk melihat perjalanan itu.</strong>
+            </p>
+
+            <p class="postcard-signoff">
+              <strong>I love you yah. Happy 55th birthday!</strong> ❤️
+            </p>
+          </article>
+
+          <!-- Lilin interaktif -->
+          <div class="candle-dock">
+            <button type="button" class="candle-btn" id="candleBtn" aria-label="Klik lilin untuk kejutan">
+              <span class="flame"></span>
+              <span class="wax"></span>
+            </button>
+            <span class="candle-label">Click the Candle!</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 3: STICKY NOTE KEJUTAN -->
+      <section class="scene scene-note" id="sceneNote">
+        <div class="scene-topbar">
+          <button type="button" class="ghost-btn" id="backToLetterBtn">← Surat</button>
+          <span class="step-pill">55th Birthday</span>
+        </div>
+
+        <div class="sticky-note">
+          <span class="tape" aria-hidden="true"></span>
+          <p class="note-badge">HAPPY 55TH!</p>
+          <!-- EDIT DI SINI: Kalimat penutup singkat -->
+          <p class="note-quote"> I LOVE YOU, YAH!</p>
+          <!-- EDIT DI SINI: Nama pengirim -->
+          <p class="note-sender">With love, <span> Kayana Hayu</span></p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
